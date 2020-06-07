@@ -1,6 +1,6 @@
 Welcome to the TwitterBot wiki!
 
-#Use
+# Use
 This bot generate a covid-19 death trend graph for a country. 
 
 # Code
