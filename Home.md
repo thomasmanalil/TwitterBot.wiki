@@ -14,3 +14,7 @@ This bot generate a covid-19 death trend graph for a country.
 
 `twitter.py` - twitter api call wrapper (uses tweepy)
 
+# Set up
+1. Add twitter access tokens to `Config\config.json`
+2. Run `python -m Bot.reply` 
+3. Verify log entries in `Logs` folder
